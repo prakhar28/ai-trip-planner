@@ -60,18 +60,6 @@ correct day count, correct currency, budget matches the request, stays within bu
 weather tool, used the budget tool. It also reports first-try-valid rate, p50/p95 latency,
 average cost, and average turns, and writes a JSON report so runs can be compared.
 
-## Results
-
-_Fill this in from your eval reports. This table is what reviewers look at first._
-
-| Metric | Value |
-| --- | --- |
-| Eval pass rate | – |
-| First-try valid rate | – |
-| p50 / p95 latency | – |
-| Avg cost per plan | – |
-| Load test (concurrent runs, p95) | – |
-
 ## Roadmap
 
 - [x] v1: queue + workers, SSE streaming, guardrails, validated output, cost tracking
